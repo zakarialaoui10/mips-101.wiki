@@ -1,0 +1,1 @@
+![](https://github.com/zakariaalaoui10/HIGH-TO-LOW/blob/346819dfa710e9ee3cd06f8139c2692d0d414c9c/images/2-nested%20if.png)
